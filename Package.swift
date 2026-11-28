@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "GPT Computer",
-    platforms: [.macOS(.v15_4)],
+    platforms: [.macOS(.v14)],
     targets: [
         .executableTarget(
             name: "GPT Computer",
